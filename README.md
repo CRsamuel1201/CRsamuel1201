@@ -7,19 +7,21 @@ technology function at a regional food distribution company in Colombia,
 owning everything from infrastructure to the apps people use every day.
 
 Most problems worth solving don't fit inside one specialty. I move across
-the stack — a Terraform config one day, a mobile UI the next, a data
-pipeline after that — and make the whole thing work together.
+the stack — a scraping robot one day, a mobile UI the next, a forecasting
+formula after that — and make the whole thing work together.
 
 ---
 
 **Stack**
 
-- **Backend & Data:** `PHP` `Python` `TypeScript` `MySQL`
-- **Frontend:** `JavaScript` `Bootstrap`
-- **Mobile:** `Flutter` `Dart`
-- **Cloud & Infrastructure:** `AWS` `Terraform` `GitHub Actions`
+- **Backend & Data:** `TypeScript` `Node.js` `Express` `Prisma` `MySQL` `Python` `PHP`
+- **Frontend:** `React` `Vite` `Tailwind` `JavaScript`
+- **Mobile:** `Flutter` `Dart` `Firebase Cloud Messaging`
+- **Automation:** `Playwright` (headless portal scraping) `node-cron`
+- **Testing:** `Vitest` — 2,500+ automated tests across backend and frontend
+- **Cloud & Infrastructure:** `AWS` `Terraform` `GitHub Actions` `PM2`
 - **Server Administration:** `CyberPanel` `OpenLiteSpeed`
-- **Integrations & Document Processing:** `WhatsApp Cloud API` `PDF Generation` `LibreOffice Automation`
+- **Integrations & Documents:** `WhatsApp Cloud API` `PDF/Excel generation` `DIAN e-invoice XML`
 
 ---
 
@@ -32,17 +34,27 @@ personnel file management. Built for a 150-employee logistics company to
 replace manual paperwork and spreadsheet payroll with a single source of
 truth.
 
-**Sales Data Processing Platform** *(private — client project)*
-End-to-end sales operations system: ~3,500 daily orders processed and
-rendered across every operational view, automated WhatsApp dispatch to the
-sales team, backed by a cloud-hosted database connected to a companion
-mobile app used in the field.
+**Distribution Operations Platform** *(private — client project)*
+What started as a sales dashboard is now the company's operating system:
+sales & KPIs (~3,500 daily orders), inventory with suggested purchase
+orders (business-day coverage, ABC/XYZ classification, safety stock),
+supplier invoices and payments, cash control, and payroll inputs — one
+backend, one database, separate modules with their own roles and sessions.
+Headless robots pull data from supplier portals every day, and a read-only
+API exposes inventory to other systems.
 
-**Offline-First Dispatch App** *(private — client project)*
-Flutter app built for field logistics teams with unreliable connectivity —
-queues dispatch actions locally, syncs automatically once a connection is
-restored, and resolves conflicts when the same data was modified from
-multiple devices while offline.
+**Offline-First Delivery App** *(private — client project, Flutter)*
+The full delivery cycle for drivers, helpers, merchandisers, warehouse and
+receiving staff: download the day's dispatch, deliver with no signal, mark
+returns and discounts, photograph credit invoices, and close the route
+cash-up. Everything syncs idempotently when the connection comes back, and
+the web side walks receiving and cashier staff through review, approval
+and the daily cash report.
+
+**Field Sales App** *(private — client project, Flutter)*
+Used daily by the sales team: monthly progress against budget, contests,
+receivables, out-of-stock products with in-app special orders, and push
+notifications (undelivered invoices, receivables due, items back in stock).
 
 ---
 

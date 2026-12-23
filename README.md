@@ -18,7 +18,7 @@ formula after that — and make the whole thing work together.
 - **Frontend:** `React` `Vite` `Tailwind` `JavaScript`
 - **Mobile:** `Flutter` `Dart` `Firebase Cloud Messaging`
 - **Automation:** `Playwright` (headless portal scraping) `node-cron`
-- **Testing:** `Vitest` — 2,500+ automated tests across backend and frontend
+- **Testing:** `Vitest` — ~3,500 automated tests across backend, web and mobile
 - **Cloud & Infrastructure:** `AWS` `Terraform` `GitHub Actions` `PM2`
 - **Server Administration:** `CyberPanel` `OpenLiteSpeed`
 - **Integrations & Documents:** `WhatsApp Cloud API` `PDF/Excel generation` `DIAN e-invoice XML`
@@ -40,6 +40,7 @@ sales & KPIs (~3,500 daily orders), inventory with suggested purchase
 orders (business-day coverage, ABC/XYZ classification, safety stock),
 supplier invoices and payments, cash control, and payroll inputs — one
 backend, one database, separate modules with their own roles and sessions.
+~160,000 lines of TypeScript and 230 data models.
 Headless robots pull data from supplier portals every day, and a read-only
 API exposes inventory to other systems.
 
@@ -55,6 +56,11 @@ and the daily cash report.
 Used daily by the sales team: monthly progress against budget, contests,
 receivables, out-of-stock products with in-app special orders, and push
 notifications (undelivered invoices, receivables due, items back in stock).
+
+**Workplace Safety & Single Sign-On** *(private — client project)*
+A safety-management module where forms are filled in and signed from the phone,
+and a portal that gives staff one login for several internal systems through
+single-use access tokens.
 
 ---
 

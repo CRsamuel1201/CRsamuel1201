@@ -34,7 +34,7 @@ personnel file management. Built for a 150-employee logistics company to
 replace manual paperwork and spreadsheet payroll with a single source of
 truth.
 
-**Distribution Operations Platform** *(private — client project)*
+**[Distribution Operations Platform](https://github.com/CRsamuel1201/distribution-platform-case-study)** *(case study — private client code)*
 What started as a sales dashboard is now the company's operating system:
 sales & KPIs (~3,500 daily orders), inventory with suggested purchase
 orders (business-day coverage, ABC/XYZ classification, safety stock),
@@ -61,6 +61,15 @@ notifications (undelivered invoices, receivables due, items back in stock).
 A safety-management module where forms are filled in and signed from the phone,
 and a portal that gives staff one login for several internal systems through
 single-use access tokens.
+
+**[Live Bingo & Trivia](https://github.com/CRsamuel1201/live-bingo)**
+Real-time game for in-person events: one projector, and everyone plays from
+their phone's browser. Server-validated claims, reconnection, and a simulator
+that runs 120 players. `Node.js` `Socket.IO` `SQLite`
+
+**[Local Voice Assistant](https://github.com/CRsamuel1201/voice-assistant)**
+Spanish push-to-talk assistant that transcribes speech and runs its language
+model on your own computer, with tool calling. `Python` `Ollama` `Whisper`
 
 ---
 

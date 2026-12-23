@@ -13,7 +13,7 @@ formula after that — and make the whole thing work together.
 
 ## Stack
 
-- **Backend & Data:** `TypeScript` `Node.js` `Express` `Socket.IO` `Prisma` `MySQL` `Python` `PHP`
+- **Backend & Data:** `TypeScript` `Node.js` `Express` `Prisma` `MySQL` `Python` `PHP`
 - **Frontend:** `React` `Vite` `Tailwind` `JavaScript`
 - **Mobile:** `Flutter` `Dart` `Firebase Cloud Messaging`
 - **Automation:** `Playwright` (headless portal scraping) `node-cron`
@@ -27,7 +27,6 @@ formula after that — and make the whole thing work together.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **[Distribution Platform: case study](https://github.com/CRsamuel1201/distribution-platform-case-study)** | How a sales dashboard became a food distributor's operating system: architecture, workflows and design decisions | TypeScript, React, Flutter, MySQL |
-| **[Live Bingo & Trivia](https://github.com/CRsamuel1201/live-bingo)** | Real-time game for in-person events: one projector, one phone per player, tested with 120 simulated players | Node.js, Socket.IO, SQLite |
 | **[HR Operations Platform](https://github.com/CRsamuel1201/-hr-document-platform)** | Contracts with e-signature, payroll and overtime, and equipment tracking, built for a 150-employee company (anonymized data) | PHP, MySQL |
 | **[Local Voice Assistant](https://github.com/CRsamuel1201/voice-assistant)** | Spanish push-to-talk assistant with local speech recognition and a local language model that calls tools | Python, Ollama, Whisper |
 
